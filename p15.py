@@ -6,4 +6,4 @@ def fact(n):
 
 
 n = int(input("Enter the number: "))
-print("The factorial of a number is:", fact(n))
+print("Thehjgyutuky factorial of a number is:", fact(n))
